@@ -27,7 +27,7 @@ RTSP is a protocol used to control and to receive video/audio streams. RTSP is v
 
 ## Where RTSP are used ?
 
-Before to enter in details, I thinks it's important to know where this protocol is used. So RTSP are used mainly by security cameras and also used by Miracast technology. A SmartTV start a RTSP client and connect to RTSP server that run on your local machine in order to receive the video of your desktop. 
+Before to enter in details, I thinks it's important to know where this protocol is used. So RTSP are used mainly by security cameras and also used by Miracast technology. And also a SmartTV can start a RTSP client and connect to RTSP server that run on your local machine in order to receive the video of your desktop. 
 
 ## KeepAlive considerations / How to maintain a continuous flow of data ?
 
