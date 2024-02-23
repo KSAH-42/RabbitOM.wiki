@@ -11,7 +11,7 @@ RTSP is a protocol used to control and to receive video/audio streams. RTSP is v
 | Methods                      | Description                                                                       |
 | ---------------------------- | --------------------------------------------------------------------------------- |
 | OPTIONS                      | List the supported methods (OPTIONS/DESCRIBE/PLAY/SETUP,etc...)                   |
-| DESCRIBE                     | Retrive the SDP                                                                   |
+| DESCRIBE                     | Retrive the SDP that contains settings used by the decoder                                                                  |
 | SETUP                        | Ask for creating a transport layer used to stream something and create a session or bundle to an existing session |
 | PLAY                         | Start the streaming                                                               |
 | PAUSE                        | Pause the streaming                                                               |
