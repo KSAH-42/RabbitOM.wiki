@@ -6,7 +6,7 @@ Few things to know about the rtsp protocol before using the .net library
 
 ## Introduction
 
-RTSP is a protocol used to control and to receive video/audio streams. RTSP is very similar to the HTTP protocol. Like HTTP protocol, you have some methods like GET/POST/TRACE/DELETE/PUT and so on, and somes headers separated by carriage returns and a message body. Here it is exactly the same thing except that the methods are dedicated for the streaming operations. RTSP proposed the following methods:
+RTSP is a protocol used to control and to receive video/audio streams. RTSP is very similar to the HTTP protocol. For instance HTTP protocol expose some methods like GET / POST / TRACE / DELETE / PUT and so on, and somes headers separated by carriage returns and a message body. Here it is exactly the same thing except that the methods are dedicated for the streaming operations. Here, RTSP proposed the following methods:
 
 | Methods                      | Description                                                                       |
 | ---------------------------- | --------------------------------------------------------------------------------- |
