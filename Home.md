@@ -66,3 +66,7 @@ SDP is a protocol used to describe a streaming session configuration, and contai
 ## About the Alpha namespace
 
 This namepsace contains classes for experimentations. And theses classes will replace all classes present in the clients namespaces.
+
+## Projects structures
+
+TODO
