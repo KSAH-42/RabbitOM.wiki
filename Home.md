@@ -36,7 +36,7 @@ Depending of cameras, you MUST send periodically a heart beat message using a pa
 AFAIK, some standards/RFC ask to use GET_PARAMETER for a keepalive/ping and not using the options. I see manufacturer that use the OPTIONS method, because OPTIONS must be implemented unlike the GET_PARAMETER and SET_PARAMETER are optional. So I recommand to ask to the camera manufacturer to be sure about the keepalive method.
 
 
-So before to start to use the .net library, please notes that you must read the documentation from the manufacturer, the heart beat mecanism are not standard from one manufacturer to an another one.
+⚠️ So before to start to use the .net library, please notes that you must read the documentation from the manufacturer, the heart beat mecanism are not standard from one manufacturer to an another one.
 
 
 ## The messaging layer
