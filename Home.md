@@ -1,8 +1,23 @@
-Welcome to the RabbitOM wiki! 
+Welcome to the Rabbit Hole wiki dedicated for streaming ! 
 
-Few things to know about the rtsp protocol before using the .net library
+This project has been created to help people to communicate using RTSP protocol very quickly and with less of effort in order to have a direct access to the raw binary stream push by a rtsp server. The other reason is to improve a legacy rtsp player written few years ago that perform also a rendering using differents types of codecs.
+
+Actually, this library has been tested with :
+
+ * 20 security cameras types (from hik, axis, sony, etc...)
+ * some a rtsp server softwares. 
+
+But not at all, it may be possible that the generic rtsp client will not be able to received stream, or lose the connection during the streaming process. 
+
+In this scenerio, the generic rtsp client afford somes features to fix heatbeat/keepalive problems which are some times more specifics depending to vendors. For other types of issues, don't hesitate to create issues to improve the quality of this library. This libray can be used to build clients to redirect streams in different transports layer.
+
+
+And so, thank you to use this library !
+
 
 # How Real Time Streaming Protocol protocol works ?
+
+Few things to know about the rtsp protocol before starting this library
 
 ## Introduction
 
