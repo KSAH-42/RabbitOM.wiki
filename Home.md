@@ -16,6 +16,13 @@ In this scenerio, the generic rtsp client afford somes features to fix heatbeat/
 And so, thank you for using this library !
 
 
+# About Async methods 
+
+You probably notice, that the client implementation used thread objects instead of async methods. 
+
+So why ?
+
+The reason comes from a vendor libray that just affect the behavior of a .net task scheduler. After an investigation, i have discovered that this vendor library introduce iusses on classes which used tasks. Because this external library set a specific size of the ThreadPool and don't allow other application to make frequent call on methods that used Task. So I decide to remove temporary this dependency. And the project begins to work normaly. Then when I have restore this dependency and change the size of the ThreadPool, and issues was solves except that the vendor libray cease to work and this dependency was required for a project ... and to wrap this dependency into a WebAPI as increased software the excepted developpement times. So the main reason comes from this story.
 
 # How Real Time Streaming Protocol protocol works ?
 
