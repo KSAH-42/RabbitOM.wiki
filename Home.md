@@ -9,8 +9,7 @@ Actually, this library has been tested with :
 
 But not at all, it may be possible that the generic rtsp client will not be able to received stream, or lose the connection during the streaming process. 
 
-In this scenerio, the generic rtsp client afford somes features to fix heatbeat/keepalive problems which are some times more specifics depending to vendors. For other types of issues, don't hesitate to create issues to improve the quality of this library. This libray can be used to build clients to redirect streams in different transports layer.
-
+In this scenerio, the generic rtsp client afford somes features to fix heatbeat/keepalive problems which are some times more specifics depending to vendors. For other types of issues, don't hesitate to create issues to improve the quality of this library.
 
 And so, thank you to use this library !
 
