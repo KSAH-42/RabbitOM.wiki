@@ -11,7 +11,10 @@ But not at all, it may be possible that the generic rtsp client will not be able
 
 In this scenerio, the generic rtsp client afford somes features to fix heatbeat/keepalive problems which are some times more specifics depending to vendors. For other types of issues, don't hesitate to create issues to improve the quality of this library.
 
-And so, thank you to use this library !
+
+
+And so, thank you for using this library !
+
 
 
 # How Real Time Streaming Protocol protocol works ?
