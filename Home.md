@@ -1,6 +1,6 @@
 Welcome to the Rabbit Hole wiki dedicated for streaming ! 
 
-This project has been created to help people to communicate using RTSP protocol very quickly and with less of effort in order to have a direct access to the raw binary stream push by a rtsp server. The other reason is to improve a legacy rtsp player written few years ago that perform also a rendering using differents types of codecs.
+This project has been created to help people to use RTSP protocol very quickly and with less of effort in order to have a direct access to the raw binary stream push by a rtsp server. The other reason is to improve a legacy rtsp player written few years ago that perform also a rendering using differents types of codecs.
 
 Actually, this library has been tested with :
 
