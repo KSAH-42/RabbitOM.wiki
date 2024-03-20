@@ -26,7 +26,7 @@ The reason comes when I was working for a specific project using a vendor libray
 
 # How Real Time Streaming Protocol protocol works ?
 
-Few things to know about the rtsp protocol before starting this library
+Few things to know about the rtsp protocol before starting to use this library
 
 ## Introduction
 
@@ -55,7 +55,7 @@ Before to enter in details, I thinks it's important to know where this protocol 
 
 ## KeepAlive considerations / How to maintain a continuous flow of data ?
 
-Depending of cameras, you MUST send periodically a heart beat message using a particular message, otherwise the streaming will be closed by the server. Please notes also, to maintain a session active you must read the documentation of the camera to know which RTSP method is need to keep alive a session. There is no predefined method for all cameras. If you are using Onvif protocol, the Onvif tells that the GetParameter must be used, but in the real world some manufacturer used the GET_PARAMETER or the SET_PARAMETER or the OPTIONS methods. It's depends of the product.
+Depending of yours cameras, you MUST send periodically a heart beat message using a particular message, otherwise the streaming will be closed by the server. Please notes also, to maintain a session active you must read the documentation of the camera to know which RTSP method is need to keep alive a session. There is no predefined method for all cameras. If you are using Onvif protocol, the Onvif tells that the GetParameter must be used, but in the real world some manufacturer used the GET_PARAMETER or the SET_PARAMETER or the OPTIONS methods. It's depends of the product.
 
 AFAIK, some standards/RFC ask to use GET_PARAMETER for a keepalive/ping and not using the options. I see manufacturer that use the OPTIONS method, because OPTIONS must be implemented unlike the GET_PARAMETER and SET_PARAMETER are optional. So I recommand to ask to the camera manufacturer to be sure about the keepalive method.
 
